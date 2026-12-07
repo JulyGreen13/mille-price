@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Исаева Юлия × Милле — брендинг</title>
+<meta name="description" content="Прайс и условия партнёрства: брендинг, айдентика и ребрендинг для клиентов Милле.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE   спокойное деловое предложение партнёру, как фирменный прайс
+   IDEA    продолжение PDF-прайса Юлии: те же цвета, Raleway, таблица-аккордеон с кейсами
+   PICTURE портрет в арке + реальные проекты (Sunday School, Etudes) в услугах
+   COLOUR  #f9f9f9 фон, графит #202321, серо-голубой #c5d0d9 / #dfe3e7
+   TYPE    Raleway 700 заголовки + Raleway 500 текст
+   LAYOUT  ПК — на всю ширину; телефон — одна колонка, галереи листаются вбок */
+:root{--bg:#f9f9f9;--ink:#202321;--mute:#6f7478;--line:#e2e4e6;--blue:#c5d0d9;--blue2:#dfe3e7;--card:#fff;--dark:#202321;--r:18px;--pad:clamp(16px,4vw,80px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Raleway,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{padding-inline:var(--pad)}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,84px)}
+h2{font-size:clamp(30px,3.4vw,54px)}
+h1 span,h2 span{color:#9aa0a5}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 14px;font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--dark);color:#fff;text-decoration:none;border-radius:99px;padding:8px 8px 8px 20px;font-weight:600;font-size:15px;min-height:48px;transition:transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;color:var(--dark);font-style:normal}
+.btn.light{background:#fff;color:var(--dark)}.btn.light i{background:var(--dark);color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid transparent}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.who{display:flex;align-items:center;gap:12px;font-size:15px;line-height:1.3}
+.who img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 18%}
+.who small{display:block;color:var(--mute);font-size:14px}
+.nav{display:flex;gap:28px;font-size:15px}
+.nav a{text-decoration:none;color:var(--mute)}.nav a:hover{color:var(--ink)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr);gap:clamp(24px,4vw,72px);padding-block:clamp(24px,4vw,56px) clamp(32px,4vw,56px);align-items:stretch}
+.lead{font-size:clamp(17px,1.4vw,21px);color:var(--mute);max-width:38em;margin:22px 0 30px}
+.sum{border-top:1px solid var(--line)}
+.sum a{display:grid;grid-template-columns:40px minmax(0,1fr) auto auto;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.sum a:hover b{text-decoration:underline}
+.sum .ic{width:40px;height:40px;border-radius:10px}
+.sum .ic svg{width:22px;height:22px}
+.sum span.n{color:var(--mute);font-size:14px;white-space:nowrap}
+.sum em{font-style:normal;font-weight:700;white-space:nowrap}
+.photo{position:relative;border-radius:999px 999px var(--r) var(--r);overflow:hidden;background:#ddd;min-height:440px;margin:0}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(1)}
+.photo figcaption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.92);border-radius:12px;padding:12px 16px;font-size:14px;line-height:1.35}
+.photo figcaption b{display:block;font-size:16px}
+/* icons */
+.ic{display:grid;place-items:center;width:56px;height:56px;border-radius:12px;background:var(--blue2);color:var(--ink);flex:none}
+.ic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+/* included band */
+.inc{background:var(--dark);color:#fff;border-radius:calc(var(--r) + 6px);padding:clamp(24px,3.5vw,56px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(20px,4vw,72px)}
+.inc .big{font-size:clamp(40px,4.6vw,72px);font-weight:700;letter-spacing:-.03em;line-height:1}
+.inc p{color:#b9bfc4;margin:14px 0 0;max-width:26em}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-content:start}
+.chips div{background:#2d3130;border-radius:12px;padding:14px 16px;line-height:1.35}
+.chips small{display:block;color:#9aa0a5;font-size:13px;margin-top:3px}
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pc{background:var(--card);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;cursor:zoom-in;border:0;padding:0;text-align:left;font:inherit;color:inherit}
+.pc img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.pc:hover img{transform:scale(1.03)}
+.pc div{padding:18px 20px 20px}
+.pc b{display:block;font-size:19px}
+.pc span{color:var(--mute);font-size:14px}
+/* sections */
+section{padding-block:clamp(48px,6vw,104px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.head p{color:var(--mute);margin:14px 0 0;max-width:40em}
+.ghost{background:var(--card);border:1px solid var(--line);border-radius:99px;font:600 14px Raleway,sans-serif;padding:0 8px 0 16px;min-height:44px;display:inline-flex;align-items:center;gap:10px;cursor:pointer;color:var(--ink)}
+.ghost i{width:28px;height:28px;border-radius:50%;background:var(--dark);color:#fff;display:grid;place-items:center;font-style:normal}
+.grp{margin-top:36px}
+.grp h3{font-size:15px;font-weight:700;background:var(--blue2);border-radius:12px 12px 0 0;padding:14px 24px;letter-spacing:0}
+.list{border-bottom:1px solid var(--line)}
+.row{border-top:1px solid var(--line);background:var(--card)}
+.rh{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:56px minmax(0,1fr) auto 40px;grid-template-areas:"ic t p pl";gap:20px;align-items:center;padding:14px 24px;cursor:pointer}
+.rh:hover .t b{text-decoration:underline;text-underline-offset:3px}
+.rh:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.rh .ic{grid-area:ic}.rh .t{grid-area:t}.rh .pr{grid-area:p}.rh .pl{grid-area:pl}
+.rh b{display:block;font-size:18px;font-weight:600;line-height:1.3}
+.rh small{display:block;color:var(--mute);font-size:14px;line-height:1.35;margin-top:2px}
+.pr{font-weight:700;white-space:nowrap;text-align:right;font-size:17px}
+.pl{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .25s,background .25s;font-size:20px;line-height:1}
+.row.open .pl{transform:rotate(45deg);background:var(--dark);color:#fff;border-color:var(--dark)}
+.rb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.row.open .rb{grid-template-rows:1fr}
+.rb>div{overflow:hidden}
+.rin{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.7fr);gap:clamp(24px,3vw,56px);padding:6px 24px 30px 100px}
+.rin h4{margin:0 0 8px;font-size:14px;color:var(--mute);font-weight:600}
+.rin ul{margin:0 0 18px;padding:0;list-style:none}
+.rin li{padding:6px 0 6px 22px;position:relative;line-height:1.4}
+.rin li::before{content:"";position:absolute;left:2px;top:13px;width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.facts span{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px}
+.gal{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:16/8.4}
+.gal button{border:0;padding:0;border-radius:12px;overflow:hidden;background:var(--blue2);cursor:zoom-in;position:relative}
+.gal button:first-child{grid-row:1/3}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal button:hover img{transform:scale(1.04)}
+.gal.one{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;aspect-ratio:3/2}
+.gal.one button:first-child{grid-row:auto}
+.gcap{grid-column:1/-1;color:var(--mute);font-size:14px;margin-top:2px}
+.rin.solo{grid-template-columns:minmax(0,1fr)}
+.rin.solo ul{columns:2;column-gap:56px;max-width:1100px}.rin.solo li{break-inside:avoid}
+.note{color:var(--mute);font-size:14px;margin-top:22px;max-width:70em}
+/* route */
+.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:8px}
+.st{position:relative;padding:58px 24px 0 0}
+.st::before{content:"";position:absolute;left:0;right:0;top:21px;height:2px;background:var(--line)}
+.st.m::before{background:var(--blue)}
+.dot{position:absolute;left:0;top:8px;width:28px;height:28px;border-radius:50%;background:var(--dark);border:4px solid var(--bg);box-sizing:content-box;margin:-4px}
+.st.m .dot{background:var(--blue)}
+.st b{display:block;font-size:18px;font-weight:600;line-height:1.3}
+.st p{margin:8px 0 0;color:var(--mute);font-size:15px;line-height:1.45}
+.tag{display:inline-block;font-size:13px;border-radius:99px;padding:3px 10px;margin-bottom:10px;background:var(--card);border:1px solid var(--line)}
+.st.m .tag{background:var(--blue2);border-color:var(--blue)}
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.term{background:var(--card);border-radius:var(--r);padding:clamp(22px,2.4vw,36px)}
+.term h3{font-size:22px;margin-bottom:12px}
+.term p{margin:0;color:#45494c}
+.pay{display:flex;flex-direction:column;gap:18px}
+.bar{display:flex;gap:6px;height:56px;margin-top:auto}
+.bar div{border-radius:12px;display:flex;align-items:center;padding:0 16px;font-weight:700;font-size:18px}
+.bar .a{flex:30;background:var(--dark);color:#fff}
+.bar .b{flex:70;background:var(--blue)}
+.barl{display:flex;gap:6px;font-size:13px;color:var(--mute);line-height:1.35}
+.barl span:first-child{flex:30}.barl span:last-child{flex:70}
+/* cta */
+.cta{background:var(--dark);color:#fff;border-radius:calc(var(--r) + 6px);padding:clamp(28px,5vw,80px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.cta h2 span{color:#8d949a}
+.cta p{color:#b9bfc4;margin:16px 0 28px;max-width:30em}
+.ct{display:grid;gap:2px;font-size:17px}
+.ct a{text-decoration:none;padding:13px 0;border-bottom:1px solid #3a3f3e;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ct a span{color:#9aa0a5;font-size:14px}
+footer{padding:28px 0 40px;color:var(--mute);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1500px);max-height:92vh}
+dialog::backdrop{background:rgba(20,22,21,.86)}
+dialog img{max-width:100%;max-height:86vh;border-radius:12px;margin:auto}
+dialog p{color:#fff;text-align:center;margin:12px 0 0;font-size:14px}
+dialog button{position:fixed;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
+@media(max-width:1100px){
+ .nav{display:none}
+ .chips{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .terms{grid-template-columns:repeat(2,minmax(0,1fr))}.pay{grid-column:1/-1}
+ .rin{padding-left:24px;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+}
+@media(max-width:900px){
+ .hero{grid-template-columns:minmax(0,1fr)}
+ .photo{min-height:0;aspect-ratio:4/4.2;max-height:480px}
+ .inc,.cta{grid-template-columns:minmax(0,1fr)}
+ 
+ .route{grid-template-columns:minmax(0,1fr)}
+ .st{padding:0 0 26px 52px}
+ .st::before{left:13px;right:auto;top:0;bottom:0;width:2px;height:auto}
+ .dot{top:4px}
+ .rin{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .rin.solo ul{columns:1}
+ .top .btn span,.who .d{display:none}
+ .top .btn{padding:0;background:none;min-height:44px}.top .btn i{width:44px;height:44px;background:var(--dark);color:#fff}
+ .terms,.chips,.proj{grid-template-columns:minmax(0,1fr)}
+ .sum a{grid-template-columns:36px minmax(0,1fr) auto;gap:12px}.sum span.n{display:none}.sum .ic{width:36px;height:36px}
+ .grp h3{padding:12px 16px}
+ .rh{grid-template-columns:44px minmax(0,1fr) 34px;grid-template-areas:"ic t pl" "ic p pl";gap:4px 14px;padding:14px 16px}
+ .rh .ic{width:44px;height:44px;border-radius:10px;align-self:start}.rh .ic svg{width:24px;height:24px}
+ .rh b{font-size:17px}
+ .pr{text-align:left;font-size:15px;margin-top:4px}
+ .pl{width:34px;height:34px}
+ .rin{padding:4px 16px 24px}
+ .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;aspect-ratio:auto;gap:8px;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}
+ .gal button{flex:0 0 84%;aspect-ratio:4/3;scroll-snap-align:start}
+ .gcap{flex:0 0 100%;display:none}
+ .gal.one{margin-inline:0;padding-inline:0}.gal.one button{flex:0 0 100%}
+ .bar div{font-size:16px;padding:0 12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <div class="who"><img src="assets/julia.jpg" alt="Юлия Исаева"><div>Исаева Юлия × Милле<small>Брендинг и айдентика<span class="d"> · декабрь 2026</span></small></div></div>
+  <nav class="nav" aria-label="Навигация"><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#route">Как работаем</a><a href="#terms">Условия</a></nav>
+  <a class="btn" href="https://t.me/JulyGreen" target="_blank" rel="noopener"><span>Написать в Telegram</span><i>↗</i></a>
+ </div>
+</header>
+
+<main>
+<div class="wrap">
+ <div class="hero">
+  <div>
+   <span class="pill">Прайс и условия для партнёров</span>
+   <h1 style="margin-top:22px">Бренд для клиентов Милле <span>от логотипа до ребрендинга</span></h1>
+   <p class="lead">Разрабатываю логотипы, фирменный стиль и айдентику с учётом будущей регистрации товарного знака. Проекты разного масштаба и бюджета, срок основных работ — 2–3 недели.</p>
+   <nav class="sum" aria-label="Разделы прайса">
+    <a href="#brand"><span class="ic" data-i="logo"></span><b>Логотип и айдентика</b><span class="n">5 услуг</span><em>от 25 000 ₽</em></a>
+    <a href="#docs"><span class="ic" data-i="book"></span><b>Бренд-документация</b><span class="n">3 услуги</span><em>от 15 000 ₽</em></a>
+    <a href="#web"><span class="ic" data-i="web"></span><b>Презентации и сайты</b><span class="n">3 услуги</span><em>от 1 000 ₽</em></a>
+    <a href="#terms"><span class="ic" data-i="doc"></span><b>Условия работы</b><span class="n">30 / 70</span><em>договор</em></a>
+   </nav>
+  </div>
+  <figure class="photo">
+   <img src="assets/julia.jpg" alt="Юлия Исаева, дизайнер">
+   <figcaption><b>Юлия Исаева</b>Дизайн, брендинг, визуальные коммуникации</figcaption>
+  </figure>
+ </div>
+
+ <div class="inc">
+  <div>
+   <div class="big">2–3 недели</div>
+   <p>занимает основной проект. Сроки и состав фиксируются в смете до старта. В каждый проект по брендингу входит:</p>
+  </div>
+  <div class="chips">
+   <div>Бриф и погружение в задачу</div>
+   <div>Анализ конкурентов и визуальной среды</div>
+   <div>Знак с учётом регистрации ТЗ<small>без сходства с известными обозначениями</small></div>
+   <div>Исключительные права заказчику<small>в полном объёме после оплаты</small></div>
+   <div>Два круга правок</div>
+   <div>Исходники для web и печати<small>AI, PDF, SVG, PNG</small></div>
+  </div>
+ </div>
+</div>
+
+<section id="projects">
+ <div class="wrap">
+  <div class="head"><div><h2>Проекты <span>из портфолио</span></h2>
+  <p>С портфолио вы можете ознакомиться на <a href="https://www.behance.net/julia_is" target="_blank" rel="noopener">Behance</a>.</p></div></div>
+  <div class="proj">
+   <button class="pc" type="button" data-src="assets/cases/style-1.jpg" data-cap="Sunday School · фирменный стиль"><img src="assets/cases/style-1.jpg" alt="Sunday School, визитки" loading="lazy"><div><b>Sunday School</b><span>Школа английского · логотип, фирменный стиль, гайдлайн, сайт</span></div></button>
+   <button class="pc" type="button" data-src="assets/cases/ident-1.jpg" data-cap="Etudes · айдентика и упаковка"><img src="assets/cases/ident-1.jpg" alt="Etudes, пакеты" loading="lazy"><div><b>Etudes</b><span>Айдентика и упаковка</span></div></button>
+  </div>
+ </div>
+</section>
+
+<section id="services" style="padding-top:0">
+ <div class="wrap">
+  <div class="head">
+   <div><h2>Услуги <span>и ориентировочная стоимость</span></h2>
+   <p>Нажмите на услугу, чтобы увидеть состав работ, результат и примеры.</p></div>
+   <button class="ghost" id="all" type="button">Раскрыть все <i>+</i></button>
+  </div>
+  <div id="groups"></div>
+  <p class="note">Стоимость указана ориентировочно, итоговая смета зависит от объёма, сложности и состава работ. Дополнительные правки, срочность, печать, лицензии и сторонние расходы рассчитываются отдельно.</p>
+ </div>
+</section>
+
+<section id="route" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><div><h2>Как работаем <span>в связке</span></h2>
+  <p>Логотип сразу проектируется под регистрацию: Милле проверяет обозначение, я вношу правки до финала, клиент получает знак, готовый к подаче.</p></div></div>
+  <div class="route">
+   <div class="st"><span class="dot"></span><span class="tag">Юлия</span><b>Бриф и анализ</b><p>Задача, аудитория, конкуренты, ограничения по нише</p></div>
+   <div class="st"><span class="dot"></span><span class="tag">Юлия</span><b>Концепции</b><p>2–3 направления знака и визуального стиля</p></div>
+   <div class="st m"><span class="dot"></span><span class="tag">Милле</span><b>Проверка обозначения</b><p>Оценка охраноспособности выбранного варианта</p></div>
+   <div class="st"><span class="dot"></span><span class="tag">Юлия</span><b>Доработка и система</b><p>Правки по итогам проверки, фирменный стиль, носители</p></div>
+   <div class="st m"><span class="dot"></span><span class="tag">Милле</span><b>Регистрация</b><p>Передача прав и исходников, подача заявки на товарный знак</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="terms" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><div><h2>Условия <span>работы</span></h2></div></div>
+  <div class="terms">
+   <div class="term"><h3>Права на результат</h3><p>Исключительные права на логотип и фирменный стиль передаются заказчику в полном объёме после оплаты. Передаю все исходники для web и печати.</p></div>
+   <div class="term"><h3>Формат партнёрства</h3><p>Работаю с клиентами Милле напрямую или в связке с вашей командой. Соблюдаю конфиденциальность, готова подписать NDA.</p></div>
+   <div class="term pay">
+    <div><h3>Договор и оплата</h3><p>Работаю по договору как самозанятая, на каждую оплату — чек «Мой налог». Сроки 2–3 недели, обговариваются индивидуально.</p></div>
+    <div class="bar"><div class="a">30%</div><div class="b">70%</div></div>
+    <div class="barl"><span>Предоплата</span><span>После согласования итоговых материалов</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="cta">
+   <div>
+    <h2>Обсудим первый проект <span>или формат сотрудничества</span></h2>
+    <p>Пришлите задачу клиента — подготовлю смету, или договоримся о созвоне.</p>
+    <a class="btn light" href="https://t.me/JulyGreen" target="_blank" rel="noopener">Написать в Telegram <i>↗</i></a>
+   </div>
+   <div class="ct">
+    <a href="https://t.me/JulyGreen" target="_blank" rel="noopener">@JulyGreen <span>Telegram</span></a>
+    <a href="tel:+79295530413">+7 (929) 553-04-13 <span>Телефон</span></a>
+    <a href="mailto:julyisaeva13@yandex.ru">julyisaeva13@yandex.ru <span>Почта</span></a>
+    <a href="https://www.behance.net/julia_is" target="_blank" rel="noopener">behance.net/julia_is <span>Портфолио</span></a>
+   </div>
+  </div>
+  <footer><span>Исаева Юлия · дизайн и брендинг</span><span>Цены актуальны на декабрь 2026</span></footer>
+ </div>
+</section>
+</main>
+
+<dialog id="lb" aria-label="Просмотр изображения"><button type="button" id="lbx" aria-label="Закрыть">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script>
+{
+const I={
+ logo:'<circle cx="12" cy="12" r="8.5"/><path d="M8.5 15.5v-7l3.5 4 3.5-4v7"/>',
+ redesign:'<path d="M19.5 12a7.5 7.5 0 0 1-13 5.1"/><path d="M4.5 12a7.5 7.5 0 0 1 13-5.1"/><path d="M17.5 3.5v3.4h-3.4"/><path d="M6.5 20.5v-3.4h3.4"/><circle cx="12" cy="12" r="2.2"/>',
+ style:'<rect x="2.8" y="6" width="13" height="9" rx="1.6"/><path d="M5.8 9.5h4M5.8 12h2.5"/><circle cx="17.5" cy="16.5" r="3.7"/>',
+ ident:'<path d="M12 3.5l8.5 4.5-8.5 4.5L3.5 8z"/><path d="M3.5 12l8.5 4.5 8.5-4.5"/><path d="M3.5 16l8.5 4.5 8.5-4.5"/>',
+ rebrand:'<rect x="2.8" y="7" width="7" height="10" rx="1.6" stroke-dasharray="2 2.2"/><rect x="14.2" y="7" width="7" height="10" rx="1.6"/><path d="M10.8 12h2.4M12 10.6l1.4 1.4-1.4 1.4"/>',
+ logobook:'<path d="M6 3.5h11a1.5 1.5 0 0 1 1.5 1.5v15.5H7.5A2 2 0 0 1 5.5 18.5V4a.5.5 0 0 1 .5-.5z"/><path d="M5.5 18.5a2 2 0 0 1 2-2h11"/><circle cx="12" cy="9.5" r="2.6"/>',
+ guide:'<rect x="3.5" y="3.5" width="12" height="17" rx="1.6"/><path d="M7 8h5M7 11.5h5M7 15h3"/><path d="M19.5 3.5v17M19.5 7h-1.6M19.5 10.5h-1.6M19.5 14h-1.6M19.5 17.5h-1.6"/>',
+ book:'<path d="M2.8 5.5c3.2-1.2 6.2-1 9.2 1 3-2 6-2.2 9.2-1v13c-3.2-1.2-6.2-1-9.2 1-3-2-6-2.2-9.2-1z"/><path d="M12 6.5v13"/>',
+ deck:'<rect x="2.8" y="4" width="18.4" height="12" rx="1.6"/><path d="M12 16v4M8 20h8"/><path d="M6.5 12.5l3-3 2.5 2 4.5-4.5"/>',
+ web:'<rect x="2.8" y="4" width="18.4" height="16" rx="1.8"/><path d="M2.8 8h18.4"/><path d="M6.5 11.5h6M6.5 14h4"/><rect x="14.5" y="11.5" width="3.5" height="5" rx=".6"/>',
+ media:'<path d="M5 8.5h14l-1.2 12H6.2z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/>',
+ doc:'<path d="M6 3.5h8l4 4v13H6z"/><path d="M14 3.5v4h4"/><path d="M9 12.5h6M9 16h4"/>'
+};
+const svg=k=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+I[k]+'</svg>';
+const c=(n,k)=>[1,2,3].map(i=>'assets/cases/'+n+'-'+i+'.jpg');
+const S=[
+ {id:'brand',t:'Логотип и айдентика',items:[
+  {i:'logo',n:'Разработка логотипа',s:'Знак и шрифтовая часть с нуля',p:'от 30 000 ₽',
+   inc:['Бриф и анализ конкурентов','2–3 концепции на выбор','Доработка выбранного варианта, 2 круга правок','Версии: цветная, монохромная, инверсия','Подготовка знака к регистрации товарного знака'],
+   res:['AI, PDF, SVG, PNG','2–3 недели'],g:c('logo'),cap:'Sunday School · логотип школы английского'},
+  {i:'redesign',n:'Редизайн логотипа',s:'Обновление без потери узнаваемости',p:'от 25 000 ₽',
+   inc:['Аудит текущего знака и его использования','2 варианта обновления','Доработка выбранного, 2 круга правок','Версии для web и печати'],
+   res:['AI, PDF, SVG, PNG','2–3 недели'],g:null},
+  {i:'style',n:'Фирменный стиль',s:'Логотип и визуальный язык бренда',p:'от 60 000 ₽',
+   inc:['Разработка логотипа','Палитра и шрифтовая пара','Графические элементы и паттерн','До 5 ключевых носителей: визитка, бланк, соцсети и др.','Логобук с правилами использования'],
+   res:['Исходники всех носителей','2–3 недели'],g:c('style'),cap:'Sunday School · визитки, бейдж, шопер'},
+  {i:'ident',n:'Комплексная айдентика',s:'Бренд под ключ: от анализа до носителей',p:'от 120 000 ₽',
+   inc:['Анализ рынка и визуальное позиционирование','Логотип и фирменный стиль','Расширенный набор носителей, до 10','Иконки, фотостиль, шаблоны соцсетей','Гайдлайн по всей системе'],
+   res:['Полный пакет исходников','сроки по смете'],g:c('ident'),cap:'Etudes · айдентика, упаковка, носители'},
+  {i:'rebrand',n:'Ребрендинг',s:'Новый визуал для действующего бизнеса',p:'от 100 000 ₽',
+   inc:['Аудит бренда и точек контакта','Новая айдентика с сохранением узнаваемости','План перехода на новые носители','Гайдлайн по обновлённой системе'],
+   res:['Полный пакет исходников','сроки по смете'],g:null}]},
+ {id:'docs',t:'Бренд-документация',items:[
+  {i:'logobook',n:'Логобук',s:'Правила использования логотипа',p:'от 15 000 ₽',
+   inc:['Версии знака и их назначение','Охранное поле и минимальные размеры','Фирменные цвета','Примеры недопустимого использования'],
+   res:null,g:['assets/cases/logobook-1.jpg'],cap:'Sunday School · правила использования логотипа'},
+  {i:'guide',n:'Гайдлайн',s:'Правила всей визуальной системы',p:'от 25 000 ₽',
+   inc:['Логотип и его версии','Цвета и типографика','Графические элементы, паттерн, иконки','Примеры носителей'],
+   res:null,g:['assets/cases/guide-1.jpg'],cap:'Sunday School · фирменная палитра с кодами цветов'},
+  {i:'book',n:'Брендбук',s:'Полная книга бренда: платформа и визуальная система',p:'от 35 000 ₽',
+   inc:['Миссия, ценности и тон коммуникации','Логотип, цвета, типографика','Графика, иконки, стикеры','Макеты носителей и правила для подрядчиков'],
+   res:null,g:['assets/cases/book-3.jpg'],cap:'Sunday School · носители из брендбука'}]},
+ {id:'web',t:'Презентации и сайты',items:[
+  {i:'deck',n:'Дизайн презентации',s:'Презентация или шаблон в фирменном стиле',p:'от 1 000 ₽ / слайд',
+   inc:['Структура и визуальная подача','Инфографика и схемы','Мастер-шаблон для самостоятельных правок'],
+   res:['PPTX, Keynote, Figma или PDF'],g:null},
+  {i:'web',n:'Лендинг на Tilda',s:'Одностраничный сайт под ключ',p:'от 35 000 ₽',
+   inc:['Прототип и структура','Дизайн в фирменном стиле','Сборка на Tilda и адаптив под телефон','Подключение форм заявок'],
+   res:null,g:null},
+  {i:'media',n:'Сопутствующие носители',s:'Визитки, листовки, баннеры, мерч',p:'по запросу',
+   inc:['Разработка в рамках фирменного стиля','Наружная реклама, мерч, упаковка','Подготовка к печати или публикации'],
+   res:['Макеты для печати и web'],g:null}]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+for(const el of document.querySelectorAll('.sum .ic'))el.innerHTML=svg(el.dataset.i);
+let k=0;
+const gal=it=>it.g?'<div class="gal'+(it.g.length===1?' one':'')+'">'+it.g.map((src,j)=>'<button type="button" data-src="'+src+'" data-cap="'+esc(it.cap)+'" aria-label="Открыть изображение '+(j+1)+'"><img src="'+src+'" alt="'+esc(it.cap)+'" loading="lazy"></button>').join('')+'</div><div class="gcap">'+esc(it.cap)+'</div>'
+ :'';
+document.getElementById('groups').innerHTML=S.map(g=>'<div class="grp" id="'+g.id+'"><h3>'+esc(g.t)+'</h3><div class="list">'+g.items.map(it=>{const i=k++;return '<div class="row"><button class="rh" type="button" aria-expanded="false" aria-controls="r'+i+'"><span class="ic">'+svg(it.i)+'</span><span class="t"><b>'+esc(it.n)+'</b><small>'+esc(it.s)+'</small></span><span class="pr">'+esc(it.p)+'</span><span class="pl" aria-hidden="true">+</span></button><div class="rb" id="r'+i+'"><div><div class="rin'+(it.g?'':' solo')+'"><div><h4>Что входит</h4><ul>'+it.inc.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+(it.res?'<h4>Результат</h4><div class="facts">'+it.res.map(x=>'<span>'+esc(x)+'</span>').join('')+'</div>':'')+'</div>'+(it.g?'<div>'+gal(it)+'</div>':'')+'</div></div></div></div>';}).join('')+'</div></div>').join('');
+const rows=[...document.querySelectorAll('.row')];
+const set=(r,o)=>{r.classList.toggle('open',o);r.querySelector('.rh').setAttribute('aria-expanded',o)};
+rows.forEach(r=>r.querySelector('.rh').addEventListener('click',()=>set(r,!r.classList.contains('open'))));
+const all=document.getElementById('all');
+all.addEventListener('click',()=>{const o=!rows.every(r=>r.classList.contains('open'));rows.forEach(r=>set(r,o));all.firstChild.textContent=o?'Свернуть все ':'Раскрыть все ';});
+set(rows[0],true);
+const GL=['срок основных работ','2–3 недели','2–3 концепции','2–3 направления','2 круга правок','2 варианта','Два круга правок','товарного знака','товарный знак','Исаева Юлия','Юлия Исаева','«Мой налог»','Sunday School','по запросу','30 000 ₽','25 000 ₽','15 000 ₽','60 000 ₽','120 000 ₽','100 000 ₽','35 000 ₽','1 000 ₽'];
+const SW='в|во|и|с|со|к|ко|о|об|у|а|на|по|до|от|за|из|не|ни|я|мы|вы|для|без|при|про|над|под|или|но|что|как|все|это|их|её|ее|чем|то|же|ли|бы';
+const reW=new RegExp('(^|[\\s(«"])('+SW+') ','gi');
+const fix=t=>{for(const g of GL)t=t.split(g).join(g.replace(/ /g,'\u00a0'));t=t.replace(reW,'$1$2\u00a0').replace(reW,'$1$2\u00a0');return t.replace(/ —/g,'\u00a0—').replace(/(\d) (?=[А-Яа-яЁёA-Za-z₽%])/g,'$1\u00a0');};
+const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentNode.closest('script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+const tn=[];while(tw.nextNode())tn.push(tw.currentNode);
+for(const n of tn){const v=fix(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;}
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-src]');if(!b)return;lbi.src=b.dataset.src;lbi.alt=b.dataset.cap||'';lbc.textContent=b.dataset.cap||'';if(lb.showModal)lb.showModal();});
+document.getElementById('lbx').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close();});
+}
+</script>
+</body>
+</html>
